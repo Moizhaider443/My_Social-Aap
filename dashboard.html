@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialApp Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Left Sidebar -->
+    <aside class="sidebar left">
+      <div class="logo">SocialApp</div>
+      <div class="user-info">
+        <h3 id="userName">User Name</h3>
+        <p id="userEmail">email@example.com</p>
+      </div>
+      <button id="logoutBtn" class="logout">Logout</button>
+      <button id="themeToggle" class="theme-btn">🌙 Dark Mode</button>
+    </aside>
+
+    <!-- Center Feed -->
+    <main class="feed">
+      <section>
+        <h2>All Users</h2>
+        <div id="userList" class="user-list"></div>
+      </section>
+
+      <section>
+        <h2>Friend Requests</h2>
+        <div id="friendRequests" class="user-list"></div>
+      </section>
+
+      <section>
+        <h2>My Friends</h2>
+        <div id="friendsList" class="user-list"></div>
+      </section>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar right">
+      <h3>Online Users</h3>
+      <div id="onlineUsers" class="online-list"></div>
+    </aside>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

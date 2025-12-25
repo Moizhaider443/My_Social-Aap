@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #080808ef, #0230c9);
+}
+.chat-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #0b0b0b;
+  border-radius: 10px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #0d0d0d;
+  color: white;
+  border-radius: 10px 10px 0 0;
+}
+header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+header button {
+  background: white;
+  color: #1877f2;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #005852;
+  display: flex;
+  flex-direction: column; /* messages vertically stacked */
+  gap: 8px; /* space between messages */
+}
+
+.message {
+  background: #1877f2;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+  display: inline-block;
+  max-width: 80%;
+  position: relative;
+}
+.message button {
+  background: #ff4d4d;
+  border: none;
+  padding: 2px 5px;
+  font-size: 12px;
+  border-radius: 3px;
+  margin-left: 5px;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  right: -50px;
+}
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f0f2f5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Sender (current user) */
+.message.sent {
+  align-self: flex-end;          /* Right side */
+  background-color: #1877f2;     /* Blue for current user */
+  color: white;
+  border-radius: 20px 20px 0 20px; /* Speech bubble style */
+  padding: 8px 12px;
+  max-width: 70%;
+  position: relative;
+}
+
+/* Receiver (friend) */
+.message.received {
+  align-self: flex-start;        /* Left side */
+  background-color: #e4e6eb;     /* Light grey for friend */
+  color: #333;
+  border-radius: 20px 20px 20px 0; /* Speech bubble style */
+  padding: 8px 12px;
+  max-width: 70%;
+  position: relative;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+.chat-input button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  margin-left: 10px;
+  cursor: pointer;
+}
